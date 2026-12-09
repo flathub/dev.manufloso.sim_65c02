@@ -172,8 +172,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ManuFlosoYT/65c02-SIM.git
-        tag: v2.7.0
-        commit: 9f43687cce29b16ae35cfb21317f38f4fc93b018
+        tag: v2.8.0
+        commit: c127dc9d8fce072d79fac22066019cdb178d4e0b
         disable-lfs: true
         x-checker-data:
           type: git
