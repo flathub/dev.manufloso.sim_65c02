@@ -54,8 +54,8 @@ modules:
       - --without-x
     sources:
       - type: archive
-        url: https://ftp.gnu.org/gnu/mtools/mtools-4.0.50.tar.bz2
-        sha256: f3a58e6cfc2634b03c240442548e3b00103692357afc28e1e7104744dd6478b5
+        url: https://ftp.gnu.org/gnu/mtools/mtools-4.0.51.tar.bz2
+        sha256: 5771e1d400ff754fccb6db31d2c69e6c246ef48c427f1338844747ec85eaa5b0
         x-checker-data:
           type: anitya
           project-id: 2028
@@ -172,8 +172,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ManuFlosoYT/65c02-SIM.git
-        tag: v2.10.0
-        commit: ae97f853578e7d21083ef56cdf6c9fb146e57992
+        tag: v2.11.0
+        commit: 7f5ce748e05a49baeb650652db0bd63845fa5a5d
         disable-lfs: true
         x-checker-data:
           type: git
