@@ -164,6 +164,8 @@ modules:
       - -DCMAKE_BUILD_TYPE=Release
       - -DBUILD_UNIT_TESTS=OFF
       - -DBUILD_SDK_BUNDLE=ON
+      - -DEMBED_SDK_ZIP=OFF
+      - -DSTATIC_LIBSTDCXX=OFF
       - -DUSE_SYSTEM_SDL3=ON
       - -DUSE_SYSTEM_OPENSSL=ON
       - -DUSE_SYSTEM_FFMPEG=ON
@@ -172,8 +174,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ManuFlosoYT/65c02-SIM.git
-        tag: v2.10.0
-        commit: ae97f853578e7d21083ef56cdf6c9fb146e57992
+        tag: v2.11.1
+        commit: a968684c06629733de44642fcae3969338832d9c
         disable-lfs: true
         x-checker-data:
           type: git
